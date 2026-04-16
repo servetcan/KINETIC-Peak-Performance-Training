@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kinetic | Forgot Password</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#0e0e0e",
+                        "surface": "#1a1919",
+                        "surface-container-highest": "#262626",
+                        "surface-container-low": "#131313",
+                        "primary": "#ff9159",
+                        "primary-container": "#ff7a2f",
+                        "on-background": "#ffffff",
+                        "on-surface": "#ffffff",
+                        "outline-variant": "#494847"
+                    },
+                    "fontFamily": {
+                        "headline": ["Lexend"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fitness-texture {
+            background-image: linear-gradient(rgba(14, 14, 14, 0.96), rgba(14, 14, 14, 0.96)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuB_8qHDYINLNaz_VbKNjEbWHjWAdpcNDXwC9KlsJCA2A9jWViU_uubb0ZARQSVSzr0XQqSkbMRQfbUAzAL0SB7hrmGXKbR9gn9Z3K5pNriJbY5ZCvBvJwQGup21-dlXnSqGR7rIOCUv9W757xNRU91Cw7cUzkpVccVC82qw8GSTOvPo8zr8F3FwzIZ_4NuPJd8qxQ_5EacNHGwj4Nbga87Y6nRm4VZB0dv3bcMZVyFxqlTm1x-5mwwvvG-O2F2hR-BnLKpeCy2Fz-4);
+            background-size: cover;
+            background-position: center;
+        }
+        .ghost-border {
+            border: 1px solid rgba(73, 72, 71, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-screen flex flex-col items-center justify-center fitness-texture">
+<main class="w-full max-w-md px-6 py-12 flex flex-col gap-10 relative z-10">
+<header class="flex flex-col items-center text-center gap-4">
+<div class="w-16 h-1 bg-primary mb-2"></div>
+<div class="flex items-center justify-center gap-4 mb-4">
+<img src="kineticlogo.png" alt="Kinetic Logo" class="h-20 w-auto object-contain" />
+<h1 class="font-headline font-black text-5xl tracking-tighter text-primary uppercase">KINETIC</h1>
+</div>
+<p class="text-on-surface-variant font-medium tracking-widest text-[10px] uppercase">Password Recovery</p>
+<a class="text-xs uppercase tracking-widest font-bold text-primary hover:text-on-primary-fixed transition-colors" href="./login.html" onclick="window.location.href='./login.html'">Back to Sign In</a>
+</header>
+<section class="bg-surface-container-low p-8 rounded-3xl shadow-2xl border border-white/5">
+<div class="mb-8">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-on-surface mb-2">Forgot your password?</h2>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+Enter your email address below and we'll send you instructions to reset your password.
+</p>
+</div>
+<form action="#" class="space-y-6">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-primary" for="recovery-email">Email Address</label>
+<div class="relative group">
+<input id="recovery-email" name="recovery-email" type="email" placeholder="name@kinetic.com" class="w-full bg-surface-container-highest ghost-border focus:ring-1 focus:ring-primary focus:border-primary border-none rounded px-4 py-4 text-on-surface placeholder:text-outline transition-all duration-200 outline-none"/>
+</div>
+</div>
+<button type="button" onclick="window.location.href='./login.html'" class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed font-headline font-black py-5 rounded-3xl shadow-lg shadow-primary/10 active:scale-[0.98] transition-all duration-150 uppercase tracking-tight text-lg">
+Send Reset Link
+</button>
+</form>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#552800",
+                    "on-tertiary": "#5e4000",
+                    "background": "#0e0e0e",
+                    "on-background": "#ffffff",
+                    "on-primary": "#531e00",
+                    "on-surface": "#ffffff",
+                    "tertiary-fixed": "#fbb423",
+                    "surface-container-highest": "#262626",
+                    "on-primary-fixed": "#000000",
+                    "on-secondary-container": "#fff6f2",
+                    "on-error": "#450900",
+                    "error": "#ff7351",
+                    "tertiary-dim": "#eba60f",
+                    "on-secondary-fixed-variant": "#803f00",
+                    "surface-container": "#1a1919",
+                    "on-surface-variant": "#adaaaa",
+                    "primary-container": "#ff7a2f",
+                    "tertiary-fixed-dim": "#eba60f",
+                    "surface-container-high": "#201f1f",
+                    "surface-variant": "#262626",
+                    "on-tertiary-fixed": "#372400",
+                    "primary-fixed": "#ff7a2f",
+                    "on-primary-fixed-variant": "#4f1c00",
+                    "secondary": "#f88d36",
+                    "inverse-surface": "#fcf8f8",
+                    "on-error-container": "#ffd2c8",
+                    "inverse-primary": "#a14100",
+                    "secondary-fixed": "#ffc69f",
+                    "primary": "#ff9159",
+                    "outline-variant": "#494847",
+                    "error-container": "#b92902",
+                    "on-tertiary-container": "#523700",
+                    "on-tertiary-fixed-variant": "#5e4000",
+                    "on-secondary": "#462000",
+                    "secondary-fixed-dim": "#ffb37d",
+                    "error-dim": "#d53d18",
+                    "on-primary-container": "#401500",
+                    "outline": "#777575",
+                    "surface-container-lowest": "#000000",
+                    "surface-bright": "#2c2c2c",
+                    "secondary-dim": "#eb832c",
+                    "surface-tint": "#ff9159",
+                    "tertiary": "#ffc562",
+                    "tertiary-container": "#fbb423",
+                    "primary-fixed-dim": "#f66700",
+                    "surface-container-low": "#131313",
+                    "inverse-on-surface": "#565554",
+                    "primary-dim": "#ff7524",
+                    "secondary-container": "#944a00",
+                    "surface-dim": "#0e0e0e",
+                    "surface": "#0e0e0e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Lexend"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .brand-font { font-family: 'Lexend', sans-serif; }
+        .glass-panel {
+            background: rgba(14, 14, 14, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-md flex justify-between items-center px-6 py-4 w-full no-border">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-zinc-400">menu</span>
+<div class="flex items-center gap-2 cursor-pointer" onclick="window.location.href='./homepage.html'">
+<img src="kineticlogo.png" alt="Kinetic Logo" class="h-20 w-auto object-contain" />
+</div>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-highest cursor-pointer" onclick="window.location.reload()">
+<img class="w-full h-full object-cover" data-alt="close up headshot of a focused professional female athlete with minimalist aesthetic and dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWtHtBBD2fr0pJB3KtvKHXrMwmtxPOj7yufWuU4PPaXK41JOlP1WTA5CMKpCcXwicpo0fNrwi_Kn68NYICGRm6CBRpYRzY6PnFsakPsaTVArwQymDfb1ABIAkyItuJA5k6NOvaEpqU8YjWhBN1808eI6H0cX241GTi6CyCW5LTu0jn_wpIfZXbcmyfKzYoJEcI1y6wkZrRVviRgl1r5_eNCoOUKmp-ozd3sSYebdXLQHFtf0SPwali9QwJxN4WXl6agX1KHrgibr4"/>
+</div>
+</nav>
+<main class="pt-24 px-6 max-w-md mx-auto">
+<!-- Header: Personalized Greeting -->
+<header class="mb-8">
+<p class="text-zinc-500 font-bold tracking-widest text-[10px] uppercase mb-1">DASHBOARD</p>
+<h1 class="text-4xl font-black tracking-tighter uppercase leading-none">Welcome back,<br/><span class="text-primary">User</span></h1>
+</header>
+<!-- Progress Section: Activity Ring/Streak -->
+<section class="mb-10">
+<div class="bg-surface-container-low p-6 rounded-lg relative overflow-hidden flex items-center justify-between">
+<div class="z-10">
+<h3 class="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-4">Weekly Intensity</h3>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-black tracking-tighter">14</span>
+<span class="text-primary font-bold uppercase text-xs">Day Streak</span>
+</div>
+<p class="text-zinc-500 text-sm mt-1 max-w-[120px]">You're in the top 5% of Kinetic athletes this week.</p>
+</div>
+<!-- Activity Ring Visual -->
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-highest" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-dasharray="351.85" stroke-dashoffset="100" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Grid: Editorial Mini Bento -->
+<section class="grid grid-cols-2 gap-4 mb-10">
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="text-[10px] font-bold uppercase text-zinc-500 block mb-2">Calories</span>
+<span class="text-2xl font-bold tracking-tight">1,240</span>
+<span class="text-primary text-[10px] block font-bold mt-1">↑ 12% vs LW</span>
+</div>
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="text-[10px] font-bold uppercase text-zinc-500 block mb-2">Duration</span>
+<span class="text-2xl font-bold tracking-tight">420<span class="text-sm font-normal ml-1">MIN</span></span>
+<span class="text-primary text-[10px] block font-bold mt-1">ON TRACK</span>
+</div>
+</section>
+<!-- My Active Courses -->
+<section class="mb-10">
+<div class="flex justify-between items-end mb-6">
+<h2 class="text-xl font-black tracking-tighter uppercase">My Active Courses</h2>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">View All</span>
+</div>
+<!-- Horizontal Scroll Area -->
+<div class="flex overflow-x-auto gap-4 pb-4 no-scrollbar -mx-6 px-6">
+<!-- Course Card 1 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-lg border-l-4 border-primary overflow-hidden cursor-pointer" onclick="window.location.href='course.html'">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover grayscale-[0.5] brightness-75" data-alt="cinematic shot of an athlete practicing advanced yoga pose in a dark industrial studio with moody orange backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMz2bjU-KmlTkks1moHV7mGte8Q3I28sn3Ak2k0S7-HP1LB2RRuGI4SHNMt_dXasDiU3FpFJGFqRB9frllDjeLePZXc-Fjr-8BqkSK0D3sjD222UVU55u9zbjMXzR_3tKgvpuM5Kt-miuZGPcJQQeZKND74HqfKyJRTjjk_WLqGGsQepSpfJsnCXg_8UYyuXdT90vUio9WK7c03fotQZrxc7MMZGiaaqqMou-ESGdNlzaZKIy-g7dIRKLCct4YsPl23e2JzcYx_Qw"/>
+<div class="absolute top-2 right-2">
+<span class="bg-tertiary-container text-on-tertiary-container text-[8px] font-black uppercase px-2 py-1 rounded-sm">INTERMEDIATE</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-lg leading-tight mb-4">Yoga Foundations</h3>
+<div class="flex justify-between items-center mb-2">
+<span class="text-[10px] font-bold text-zinc-400 uppercase">Progress</span>
+<span class="text-[10px] font-bold text-primary">60%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[60%]"></div>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-lg border-l-4 border-primary overflow-hidden cursor-pointer" onclick="window.location.href='course.html'">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover grayscale-[0.5] brightness-75" data-alt="close up of heavy iron weights in a professional gym with dramatic contrast and subtle atmospheric smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfldB7gcbo9Z1dVcoIhOvBheij3IvV_MGu33uamJRao94rqAj75_8cYD6dJKwIpjNOQzVlzmUj_uwzqGG2bZzMu4-D4b6tC_laGUi1RWey9eze37tb79fFnfFjlmwoi7jxj5w-Hm_3J0Dhh_uChnEA-NVaUj3oiufm-49xuTxaO7dbSHNAjgvR52b2iU0jw0DuVOC1euLoCYuHLp_R_WG_UlR2xW-pciDtBXIvwYixpZ21N9_YUhuQwczDmPab-fmdAUsnTZYCMrc"/>
+<div class="absolute top-2 right-2">
+<span class="bg-tertiary-container text-on-tertiary-container text-[8px] font-black uppercase px-2 py-1 rounded-sm">ADVANCED</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-lg leading-tight mb-4">Power Lifting</h3>
+<div class="flex justify-between items-center mb-2">
+<span class="text-[10px] font-bold text-zinc-400 uppercase">Progress</span>
+<span class="text-[10px] font-bold text-primary">45%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[45%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recommended Training: Precision Primitives -->
+<section class="mb-12">
+<h2 class="text-xl font-black tracking-tighter uppercase mb-6">Daily Prescription</h2>
+<div class="space-y-4">
+<div class="bg-surface-container-highest p-4 rounded-lg flex items-center justify-between group active:scale-95 duration-150">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">fitness_center</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Metabolic Conditioning</h4>
+<p class="text-[10px] text-zinc-500 uppercase tracking-widest">24 MIN • HIGH INTENSITY</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-zinc-600 group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<div class="bg-surface-container-highest p-4 rounded-lg flex items-center justify-between group active:scale-95 duration-150">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">self_improvement</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Recovery Breathwork</h4>
+<p class="text-[10px] text-zinc-500 uppercase tracking-widest">10 MIN • RECOVERY</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-zinc-600 group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-md flex justify-around items-center pt-3 pb-6 px-4 w-full shadow-[0_-4px_20px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#FF6B00] scale-110 active:translate-y-1 duration-200" href="./homepage.html" onclick="window.location.href='./homepage.html'">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 hover:text-[#ff9159] transition-all active:translate-y-1 duration-200" href="./course.html" onclick="window.location.href='./course.html'">
+<span class="material-symbols-outlined">school</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 hover:text-[#ff9159] transition-all active:translate-y-1 duration-200" href="./course.html" onclick="window.location.href='./course.html'">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Training</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 hover:text-[#ff9159] transition-all active:translate-y-1 duration-200" href="./login.html" onclick="window.location.href='./login.html'">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button: Contextual -->
+<div class="fixed bottom-24 right-6 z-40">
+<button class="w-14 h-14 bg-gradient-to-br from-primary to-primary-container rounded-full shadow-lg flex items-center justify-center text-on-primary-fixed active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 28px;">add</span>
+</button>
+</div>
+</body></html>

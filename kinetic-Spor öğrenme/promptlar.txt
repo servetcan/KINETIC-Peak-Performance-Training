@@ -1,0 +1,15 @@
+1. Tasarımı Başlatırken (Ana Sayfa İçin Girdiğim Prompt):
+
+"Bana 'Kinetic' adında bir spor ve fitness online eğitim sitesi için mobil uyumlu bir ana sayfa tasarla. Tema genel olarak koyu (dark mode) olsun ama aralara enerjik neon turuncu detaylar serpiştir. En üstte sade, tipografik bir logo olsun. Hemen altına motive edici büyük bir başlık ve 'Start Training' butonu koy. Onun altına da 'Trending Courses' başlığı açıp ağırlık kaldırma, HIIT gibi 2-3 tane kurs kartı ekle. Kartlarda küçük bir resim, kurs adı ve fiyatı bulunsun. Tasarım kalabalık olmasın, çok temiz ve anlaşılır dursun."
+
+2. Kurs Detay Sayfası (Girdiğim Prompt):
+
+"Çok iyi oldu şimdi aynı renkleri ve temayı bozmadan bir 'Kurs Detay' sayfası yapalım. En üste kocaman bir video oynatıcı alanı koy. Hemen altına kursun adını, eğitmenin adını, süresini ve fiyatını yaz. Kullanıcının satın alması için büyük, dikkat çekici bir 'Enroll Now' butonu ekle. Sayfanın alt kısmına da kursun müfredatını (Curriculum) liste halinde göster, 3-4 tane ders başlığı olsun. Telefondan girildiğinde aşağı kaydırarak rahatça okunabilsin."
+
+3. Giriş Sayfası (Girdiğim Prompt):
+
+"Şimdi kullanıcıların kursu satın almadan önce girecekleri bir 'Login / Sign Up' sayfası tasarla. Arka plan yine siyah/koyu gri tonlarında kalsın, belki çok silik sportif bir doku eklenebilir. Sadece e-posta ve şifre girmek için çok sade iki tane kutucuk ve kocaman bir 'Sign In' butonu olsun. Butonun altına da ufak bir yazıyla 'Create an account' linki ekle. Çok karmaşık olmasın, sadece işlevine odaklansın."
+
+4. Kullanıcı Paneli (Girdiğim Prompt):
+
+"Son olarak kullanıcı giriş yaptıktan sonra onu karşılayacağımız kontrol panelini (Dashboard) yapalım. Üstte 'Welcome back' diye bir karşılama mesajı olsun. Hemen altına kullanıcının gelişimini veya bitirdiği antrenmanları gösteren küçük bir ilerleme grafiği koy. Sayfanın devamında da 'My Active Courses' (Aktif Kurslarım) bölümü olsun ve kullanıcının aldığı kursları yatay kartlar şeklinde görelim. Bu kartların üzerinde kursun yüzde kaçını bitirdiğini gösteren bir doluluk çubuğu (progress bar) kesinlikle olsun."

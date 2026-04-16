@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kinetic | Performance Performance Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#552800",
+                        "on-tertiary": "#5e4000",
+                        "background": "#0e0e0e",
+                        "on-background": "#ffffff",
+                        "on-primary": "#531e00",
+                        "on-surface": "#ffffff",
+                        "tertiary-fixed": "#fbb423",
+                        "surface-container-highest": "#262626",
+                        "on-primary-fixed": "#000000",
+                        "on-secondary-container": "#fff6f2",
+                        "on-error": "#450900",
+                        "error": "#ff7351",
+                        "tertiary-dim": "#eba60f",
+                        "on-secondary-fixed-variant": "#803f00",
+                        "surface-container": "#1a1919",
+                        "on-surface-variant": "#adaaaa",
+                        "primary-container": "#ff7a2f",
+                        "tertiary-fixed-dim": "#eba60f",
+                        "surface-container-high": "#201f1f",
+                        "surface-variant": "#262626",
+                        "on-tertiary-fixed": "#372400",
+                        "primary-fixed": "#ff7a2f",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "secondary": "#f88d36",
+                        "inverse-surface": "#fcf8f8",
+                        "on-error-container": "#ffd2c8",
+                        "inverse-primary": "#a14100",
+                        "secondary-fixed": "#ffc69f",
+                        "primary": "#ff9159",
+                        "outline-variant": "#494847",
+                        "error-container": "#b92902",
+                        "on-tertiary-container": "#523700",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "on-secondary": "#462000",
+                        "secondary-fixed-dim": "#ffb37d",
+                        "error-dim": "#d53d18",
+                        "on-primary-container": "#401500",
+                        "outline": "#777575",
+                        "surface-container-lowest": "#000000",
+                        "surface-bright": "#2c2c2c",
+                        "secondary-dim": "#eb832c",
+                        "surface-tint": "#ff9159",
+                        "tertiary": "#ffc562",
+                        "tertiary-container": "#fbb423",
+                        "primary-fixed-dim": "#f66700",
+                        "surface-container-low": "#131313",
+                        "inverse-on-surface": "#565554",
+                        "primary-dim": "#ff7524",
+                        "secondary-container": "#944a00",
+                        "surface-dim": "#0e0e0e",
+                        "surface": "#0e0e0e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Lexend"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.fitness-texture {
+    background-image: linear-gradient(rgba(14, 14, 14, 0.95), rgba(14, 14, 14, 0.95)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuB_8qHDYINLNaz_VbKNjEbWHjWAdpcNDXwC9KlsJCA2A9jWViU_uubb0ZARQSVSzr0XQqSkbMRQfbUAzAL0SB7hrmGXKbR9gn9Z3K5pNriJbY5ZCvBvJwQGup21-dlXnSqGR7rIOCUv9W757xNRU91Cw7cUzkpVccVC82qw8GSTOvPo8zr8F3FwzIZ_4NuPJd8qxQ_5EacNHGwj4Nbga87Y6nRm4VZB0dv3bcMZVyFxqlTm1x-5mwwvvG-O2F2hR-BnLKpeCy2Fz-4);
+    background-size: cover;
+    background-position: center
+    }
+.ghost-border {
+    border: 1px solid rgba(73, 72, 71, 0.15)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body antialiased min-h-screen flex flex-col items-center justify-center fitness-texture" data-alt="Dark dramatic gym interior with soft atmospheric lighting and subtle equipment silhouettes in deep shadows">
+<!-- Login Shell Suppression: Per instructions, TopAppBar and BottomNavBar are excluded for transactional login screens -->
+<main class="w-full max-w-md px-6 py-12 flex flex-col gap-12 relative z-10">
+<!-- Brand Identity -->
+<header class="flex flex-col items-center text-center gap-4">
+<div class="w-16 h-1 w-16 bg-primary mb-2"></div>
+<div class="flex items-center justify-center gap-4 mb-4">
+<img src="kineticlogo.png" alt="Kinetic Logo" class="h-20 w-auto object-contain" />
+<h1 class="font-headline font-black text-5xl tracking-tighter text-primary uppercase">KINETIC</h1>
+</div>
+<p class="text-on-surface-variant font-medium tracking-widest text-[10px] uppercase">Peak Performance Training</p>
+<a class="text-xs uppercase tracking-widest font-bold text-primary hover:text-on-primary-fixed transition-colors" href="./homepage.html" onclick="window.location.href='./homepage.html'">Back to Home</a>
+</header>
+<!-- Form Section -->
+<section class="bg-surface-container-low p-8 rounded shadow-2xl relative">
+<div class="mb-8">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-on-surface mb-2">Welcome Back</h2>
+<p class="text-on-surface-variant text-sm">Enter your credentials to access your dashboard.</p>
+</div>
+<form action="#" class="space-y-6">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-primary" for="email">Email Address</label>
+<div class="relative group">
+<input class="w-full bg-surface-container-highest ghost-border focus:ring-1 focus:ring-primary focus:border-primary border-none rounded px-4 py-4 text-on-surface placeholder:text-outline transition-all duration-200 outline-none" id="email" name="email" placeholder="name@kinetic.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label text-[10px] uppercase tracking-widest font-bold text-primary" for="password">Password</label>
+<a class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant hover:text-primary transition-colors" href="./forgot.html" onclick="window.location.href='./forgot.html'">Forgot?</a>
+</div>
+<div class="relative group">
+<input class="w-full bg-surface-container-highest ghost-border focus:ring-1 focus:ring-primary focus:border-primary border-none rounded px-4 py-4 text-on-surface placeholder:text-outline transition-all duration-200 outline-none" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="pt-4">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed font-headline font-black py-5 rounded shadow-lg shadow-primary/10 active:scale-[0.98] transition-all duration-150 uppercase tracking-tight text-lg" type="button" onclick="window.location.href='userdashboard.html'">
+                        Sign In
+                    </button>
+</div>
+</form>
+<!-- SSO Options -->
+<div class="mt-8 pt-8 border-t border-outline-variant/10">
+<p class="text-center text-outline text-[10px] uppercase tracking-widest font-bold mb-4">Or continue with</p>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-surface-container-highest py-3 rounded flex items-center justify-center gap-2 hover:bg-surface-variant transition-colors group">
+<span class="material-symbols-outlined text-sm" data-icon="google">google</span>
+<span class="text-xs font-bold uppercase tracking-widest">Google</span>
+</button>
+<button class="bg-surface-container-highest py-3 rounded flex items-center justify-center gap-2 hover:bg-surface-variant transition-colors group">
+<span class="material-symbols-outlined text-sm" data-icon="apple" data-weight="fill" style="font-variation-settings: 'FILL' 1;">ios</span>
+<span class="text-xs font-bold uppercase tracking-widest">Apple</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Footer Action -->
+<footer class="text-center">
+<p class="text-on-surface-variant text-sm font-medium">
+                New to the platform? 
+                <a class="text-primary font-bold hover:underline underline-offset-4 ml-1 transition-all" href="#">Create an Account</a>
+</p>
+</footer>
+</main>
+<!-- Background Decoration -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<div class="absolute -top-[20%] -left-[10%] w-[60%] h-[60%] bg-primary/5 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-[20%] -right-[10%] w-[60%] h-[60%] bg-primary-container/5 blur-[120px] rounded-full"></div>
+</div>
+</body></html>
